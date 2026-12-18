@@ -131,3 +131,13 @@ AI suggestions were reviewed before implementation, and selected changes were ap
 ## Author
 
 Developed as a MERN stack project.
+## Application Screenshots
+
+### Dashboard
+![JobTrack Dashboard](client/screenshots/dashboard.png)
+
+### My Applications
+![My Applications](client/screenshots/applications.png)
+
+### Settings
+![Settings](client/screenshots/settings.png)
