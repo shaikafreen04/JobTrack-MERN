@@ -100,8 +100,27 @@ Open the local URL displayed by Vite in your browser.
 
 ## AI Tool Usage
 
-AI-assisted development activities will be documented here, including prompts used, suggestions reviewed, changes accepted or rejected, and independent verification.
+CodeZero AI was used as an AI-assisted development tool during the development of JobTrack.
 
+### Activities Performed
+
+1. **Project Structure Analysis:** Reviewed the frontend, backend, database structure, and application workflow.
+2. **Backend Code Review:** Analysed API routes, controllers, database connection, and validation logic.
+3. **Frontend Code Review:** Reviewed React components, API integration, error handling, and user interface improvements.
+4. **Security Review:** Identified potential security issues, including unrestricted CORS, missing input validation, and invalid ID handling.
+5. **Code Improvements:** Used selected AI suggestions to improve backend validation, database connection handling, CORS configuration, and error responses.
+
+### Verification
+
+The implemented changes were independently tested using API requests through PowerShell. Tests included invalid job IDs, invalid URLs, empty URL values, and nonexistent job records.
+
+AI suggestions were reviewed before implementation, and selected changes were applied and tested.
+
+## Limitations
+
+- User authentication and authorization are not implemented.
+- The current API does not provide user-specific application ownership.
+- Additional security improvements are required before production deployment.
 ## Future Improvements
 
 - User authentication
