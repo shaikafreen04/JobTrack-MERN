@@ -54,7 +54,7 @@ JobTrack/
 
 ```bash
 git clone https://github.com/shaikafreen04/JobTrack-MERN.git
-cd JobTrack
+cd JobTrack-MERN
 ```
 
 ### 2. Setup Backend
